@@ -38,8 +38,8 @@ package articulos;
         System.out.println(numHoras + " horas" + " y " + numMinutos + " minutos");
     }
     //getDuracionSegundos() que devuelva la duración en segundos
-    public void getDuracionSegundos () {
-       int numSegundos = duracionMinutos * 60;
+    public int getDuracionSegundos () {
+        return duracionMinutos * 60;
     }
 
     //toSTRING
